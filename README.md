@@ -1,0 +1,50 @@
+# 📊 Projects Portfolio
+
+Welcome to my Projects Portfolio! This repository is where i document my hands-on projects in data analysis and  data analytics. 
+
+Contents:
+
+- 🐍 **Python Projects**
+- 🗄️ **SQL Projects** 
+- 📈 **Power BI & Tableau Projects**
+
+---
+
+## 🐍 Python Projects
+
+| Project Link | Area of Analysis | Project Description | Libaries | Recommendations
+|:---|:---|:---|:---|:---|
+| [Absenteeism Case Study](#https://github.com/valionic9899/Project_Repository/blob/main/02-Python-Projects/Absenteeism%20case%20study/notebooks/Absenteeism_case_study.ipynb) | Exploratory Data Analysis, Data wrangling, Predictive modelling | A study in which aims to use predictive modelling by providing advance insights into potential absenteeism patterns which could assist key personnel such as HR managers and workforce planners, in improving employee scheduling, workforce allocation and contingency planning. | Sci-kit learn, Pandas, Matplotlib| Convert the technical model outputs and SHAP feature contributions into practical HR interventions, enabling management to proactively identify at-risk employees and implement targeted retention or wellness initiatives|
+| [Spam SMS Detection](#) | Data Cleaning, Text Tokenization, Bag of Words, | A solution to Spam SMS detection dataset from UCI Machine learning repository. This project aims to  improve the baseline performance in spam sms detection.|SpaCy, NumPy, Pandas, Sci-Kit learn| Even thought the model demonstrated excellent classification performance, Continuous feeding and updating of new data and fine tuning of the hyperparameters should be implemented to effectively classify text data in constantly changing and advancing technology in real world cases.  |
+
+---
+
+## 🗄️ SQL Projects
+
+| Project Link | Area of Analysis | Project Description |
+|:---|:---|:---|
+| [On-Going](#) | Target: Business Analysis | Used SQL queries to analyze business performance and identify key trends. |
+| [On-Going](#) | Target: Data exploration and data quality check| Explore datasets using joins, aggregations, subqueries, and window functions. |
+
+---
+
+## 📈 Power BI & Tableau Projects
+
+| Project Link | Area of Analysis | Project Description |
+|:---|:---|:---|
+| [Not Yet started](#) | Sales Performance | Developed an interactive dashboard to monitor sales performance and business KPIs. |
+| [Not Yet started](#) | Business Intelligence | Created visualizations to communicate trends and support data-driven decision-making. |
+
+---
+
+## ⭐ Acknowledgements
+
+- **👨‍💻 Python Programming:** [365 Careers](#https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/), [Jose Portilla, Pierian Training](#https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/?couponCode=MT261214G3), [Dr. Hadelin  De Ponteves, Kirill Eremenko](#https://www.udemy.com/course/machinelearning/?couponCode=MT261214G3) via Udemy Courses
+- **🏃‍♂️‍➡️ SQL Database:** 
+ Ongoing [DataWithBaraa](#https://www.youtube.com/@DataWithBaraa) 
+- **Data Visualization:** Power BI, Tableau (Not yet learned)
+- **Other Tools:** Excel, Jupyter Notebook (Not yet learned)
+
+---
+
+*Thank you for visiting my portfolio!*
