@@ -29,7 +29,7 @@ Contents:
 
 | Project Link | Area of Analysis | Project Description |
 |:---|:---|:---|
-| [SQL Learning scripts](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/sql%20scripts/SQL%20LESSONS) | Target: On-going Study about SQL Subquery, CTE, CTAS  | Building my foundational knowledge about data language with SQL Server.|
+| [SQL Learning scripts](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/sql%20scripts) | Target: On-going Study about SQL Subquery, CTE, CTAS  | Building my foundational knowledge about data language with SQL Server.|
 | [On-Going](#) | Target: Business Analysis | Used SQL queries to analyze business performance and identify key trends. |
 | [On-Going](#) | Target: Data exploration and data quality check| Explore datasets using joins, aggregations, subqueries, and window functions. |
 
