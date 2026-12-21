@@ -30,7 +30,7 @@ Contents:
 | Project Link | Area of Analysis | Project Description |
 |:---|:---|:---|
 | [SQL Learning scripts](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/sql%20scripts) | Target: On-going Study about SQL Subquery, CTE, CTAS  | Building my foundational knowledge about data language with SQL Server.|
-| [On-Going](#) | Target: Business Analysis | Used SQL queries to analyze business performance and identify key trends. |
+| [SQL Data Warehouse](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/02%20sql-data-warehouse-project) | Target: Build a Functional Data Warehouse | Build a Functional Data Warehouse following the Medallion Architecture. |
 | [On-Going](#) | Target: Data exploration and data quality check| Explore datasets using joins, aggregations, subqueries, and window functions. |
 
 
