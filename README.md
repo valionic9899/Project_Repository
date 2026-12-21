@@ -1,4 +1,4 @@
-<a id='title'></a>
+<img width="1" height="1" alt="image" src="https://github.com/user-attachments/assets/1ee1d31d-6a4e-4580-82b7-d70ee5f232ce" /><a id='title'></a>
 # 📊 Projects Portfolio
 
 Welcome to my Projects Portfolio! This repository is where i document my hands-on projects in data analysis and  data analytics. 
@@ -29,8 +29,8 @@ Contents:
 
 | Project Link | Area of Analysis | Project Description |
 |:---|:---|:---|
-| [SQL Learning scripts](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/sql%20scripts) | Target: On-going Study about SQL Subquery, CTE, CTAS  | Building my foundational knowledge about data language with SQL Server.|
-| [SQL Data Warehouse](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/02%20sql-data-warehouse-project) | Target: Build a Functional Data Warehouse | Build a Functional Data Warehouse following the Medallion Architecture. |
+|🏗[SQL Learning scripts](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/sql%20scripts) | Target: On-going Study about SQL Subquery, CTE, CTAS  | Building my foundational knowledge about data language with SQL Server.|
+|🏗[SQL Data Warehouse](https://github.com/valionic9899/Project_Repository/tree/main/01-SQL-Projects/02%20sql-data-warehouse-project) _On-Going_| Target: Build a Functional Data Warehouse | Build a Functional Data Warehouse following the Medallion Architecture. |
 | [On-Going](#) | Target: Data exploration and data quality check| Explore datasets using joins, aggregations, subqueries, and window functions. |
 
 
@@ -42,8 +42,8 @@ Contents:
 
 | Project Link | Area of Analysis | Project Description |
 |:---|:---|:---|
-| [Not Yet started](#) | Sales Performance | Developed an interactive dashboard to monitor sales performance and business KPIs. |
-| [Not Yet started](#) | Business Intelligence | Created visualizations to communicate trends and support data-driven decision-making. |
+|🚧 [Not Yet started](#) | Sales Performance | Developed an interactive dashboard to monitor sales performance and business KPIs. |
+|🚧 [Not Yet started](#) | Business Intelligence | Created visualizations to communicate trends and support data-driven decision-making. |
 
 
 
