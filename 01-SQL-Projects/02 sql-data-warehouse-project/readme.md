@@ -14,24 +14,14 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 
 
 #### Objective
-
-
 Develop SQL-based analytics to deliver detailed insights into:
-
-
 **Customer Behavior**
-
-
 **Product Performance**
-
-
 **Sales Trends**
-
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 
+👉 let me walk you through the step by step process. [link](#)
+
 
 I'm Nico, I am learning sql to become a productive Data Engineer, This is my learning process and this project will be my baseline project while i'm still learning.
-
-
-
