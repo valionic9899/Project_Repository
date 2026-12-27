@@ -1,4 +1,23 @@
+/*
+=============================================================
+Store Procedure: Load Bronze Layer (Source --> Bronze)
+=============================================================
+Script Purpose:
+
+Script Purpose:
+	This stored procedure performs the ETL (Extract, Transform, Load) process 
+	to populate the 'bronze' schema tables from the 'sources' schema.
+Actions Performed:
+	- Truncates bronze tables.
+	- Inserts raw data from source csv files into Bronze tables.
+Parameters:
+	None.
+	This stored procedure does not accept any parameters or return any values.
+
+Usage Example:
 EXEC bronze.load_bronze;
+=============================================================
+*/
 
 CREATE OR ALTER PROCEDURE bronze.load_bronze AS 
 BEGIN
