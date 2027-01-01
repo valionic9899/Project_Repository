@@ -35,10 +35,11 @@ Contents:
  - The Medallion architecture, this aims to progressively improve data quality, structure, and business usability as data flows from raw source files into analytics-ready models.
 <img width="969" height="493" alt="image" src="https://github.com/user-attachments/assets/99dfcbdd-5e18-46c9-a431-4c6c682440b6" />
 
-
+[Back to contents🔝](#contents) 
 
 <a id='setup'></a>
 ## 💡 2. Project Initialization, Database & Schema Setup: 
+
 
 __2.1 Naming Conventions__: In this project we used the _`snake_case`_ naming conventions. Please see the detailed naming conventions at docs [section](https://github.com/valionic9899/Project_Repository/blob/main/01-SQL-Projects/02%20sql-data-warehouse-project/02%20docs/naming_convention.md).
 
@@ -50,10 +51,12 @@ __2.3 Layer Responsibilities__:
   * Silver Layer (Cleansed & Conformed)
   * Gold Layer (Business-Ready)
 
+[Back to contents🔝](#contents) 
 
 
 <a id='etl'></a>
 ## 📌 3. ETL Pipelines: Loading Source Files and Moving Through the Layers
+
 
 The Extract, Transform, and Load (ETL) pipeline automates the movement of data across all three layers using structured SQL scripts.
 
@@ -104,6 +107,8 @@ __3.2. Building the Silver Layer__
  
   * <img width="823" height="403" alt="image" src="https://github.com/user-attachments/assets/4ce92c28-2129-4e22-a37b-6a1e80615c55" />
 
+[Back to contents🔝](#contents) 
+
 
 __3.3 Building the Gold Layer__
 
@@ -118,9 +123,11 @@ __3.3 Building the Gold Layer__
 |  Schema & Naming Consistency  |  Ensuring column names were intuitive and business-friendly (replacing cryptic ERP codes like cst_gndr with clear names like gender) while maintaining accurate mappings. |
 |  Referential Integrity  |  Verifying that every transaction key in fact_sales matched a valid surrogate key in dim_customers and dim_products so no records were lost during LEFT JOIN operations. |
 
+[Back to top🔝](#contents) 
 
 <a id='rat'></a>
 ## 🔎 4. Repeatability and Traceability
+[Back to contents🔝](#contents) 
 
 __4.1. Stored Procedures__
 
@@ -144,8 +151,12 @@ __4.2. Traceability__
 * __Root-Cause Debugging__: Enables analysts to trace any discrepancy in a Gold dashboard metric back through the exact transformation rules in Silver to the raw record in Bronze.
 
 
+[Back to contents🔝](#contents) 
+
+
 <a id='conclusion'></a>
 ## ✨ 5. Conclusion and Recommendation
+
 
 __5.1 Conclusion__
 
