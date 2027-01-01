@@ -1,6 +1,6 @@
+<a id='top'></a>
 # 🚀 Data Warehouse and Analytics Project (Data Engineering)
 
-<a id='top'></a>
 ## Objective
 Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
 
