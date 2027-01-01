@@ -175,9 +175,9 @@ __5.2 Recommendations__*
 ---
 
 
-👋 Thank you for exploring this project. I welcome any feedback, questions, or opportunities to connect, again I'm Nicodemus Valdez.
+👋 Thank you for exploring this project. I welcome any feedback, questions, or opportunities to connect, again I'm Nicodemus Valdez aspiring Data Engineer, I'm building foundational knowledge in Data Engineering (SQL, Python, Databricks).
 
 Building and learning this Medallion Architecture data warehouse was a rewarding journey in turning raw, fragmented data into a clean and reliable foundation for business insights.
-Special thanks to the Youtube creator [DataWithBaraa](https://www.youtube.com/@DataWithBaraa). 
+Special thanks to Mr. [DataWithBaraa](https://www.youtube.com/@DataWithBaraa) for the Data Engineering and Analytics contents. 
 
 [Back to top🔝](#top) 
