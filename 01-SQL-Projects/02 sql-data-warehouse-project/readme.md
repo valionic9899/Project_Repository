@@ -180,4 +180,4 @@ __5.2 Recommendations__*
 Building and learning this Medallion Architecture data warehouse was a rewarding journey in turning raw, fragmented data into a clean and reliable foundation for business insights.
 Special thanks to the Youtube creator [DataWithBaraa](https://www.youtube.com/@DataWithBaraa). 
 
-[Back to top🔝](#contents) 
+[Back to top🔝](#top) 
