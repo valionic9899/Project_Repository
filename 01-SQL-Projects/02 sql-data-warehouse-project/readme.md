@@ -9,21 +9,21 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 <a id='contents'></a>
 Contents: 
 
-* [ Section 1. Design Project Architecture](objective)
+* [ Section 1. Design Project Architecture](#objective)
   * The SQL Data warehouse
   * The Medallion Architecture
-* [Section 2. Project Initialization, Database & Schema Setup](design)
+* [Section 2. Project Initialization, Database & Schema Setup](#design)
   * Section 2.1 Naming Conventions
   * Section 2.2 Database Creation and Schema
   * Section 2.3 Layer Responsibilities
-* [Section 3. ETL Pipelines: Loading Source Files and Moving Through the Layers](etl)
+* [Section 3. ETL Pipelines: Loading Source Files and Moving Through the Layers](#etl)
   *  Section 3.1 Building the Bronze Layer
   *  Section 3.2 Building the Silver Layer
   *  Section 3.3 Building the Gold Layer
-* [Section 4. Repeatability and Traceability](rat)
+* [Section 4. Repeatability and Traceability](#rat)
   * Section 4.1 Stored Procedures
   * Section 4.2 Traceability
-* [Section 5. Conclusion and Recommendation](conclusion)
+* [Section 5. Conclusion and Recommendation](#conclusion)
   * Section 5.1 Conclusion
   * Section 5.2 Recommendations
 
@@ -169,4 +169,4 @@ __5.2 Recommendations__*
 Building and learning this Medallion Architecture data warehouse was a rewarding journey in turning raw, fragmented data into a clean and reliable foundation for business insights.
 Special thanks to the Youtube creator [DataWithBaraa](https://www.youtube.com/@DataWithBaraa). 
 
-[Back to top🔝](contents) 
+[Back to top🔝](#contents) 
